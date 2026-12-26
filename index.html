@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>虾米记账 - 个人记账工具 | Shrimpy Book 官方网站</title>
+  <meta name="description" content="虾米记账（Shrimpy Book）由苏州姑苏遐米信息技术开发运营，是一款轻量、清爽的个人记账工具，支持快速记录日常收支、分类统计报表、周期与分期计划管理以及多账本协作同步。" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="虾米记账 Shrimpy Book 首页">
+        <img src="assets/logo-108.png" alt="虾米记账 Logo" class="brand-logo-sm" width="38" height="38" />
+        <div class="brand-names">
+          <span class="brand-cn">虾米记账</span>
+          <span class="brand-en">Shrimpy Book</span>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#features">核心功能</a>
+        <a href="#screenshots">界面展示</a>
+        <a href="#about">关于我们</a>
+        <a href="terms.html">用户协议</a>
+        <a href="privacy.html">隐私政策</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首屏：应用名称、一句话简介、108×108+ 应用图标与获取状态说明 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="app-identity-card">
+            <img
+              src="assets/app-icon.png"
+              alt="虾米记账（Shrimpy Book）应用图标"
+              class="app-icon-hero"
+              width="112"
+              height="112"
+            />
+            <div class="app-identity-meta">
+              <span class="platform-tag">iOS 原生记账应用</span>
+              <span class="app-identity-title">虾米记账 / Shrimpy Book</span>
+              <span class="app-identity-sub">运营主体：苏州姑苏遐米信息技术</span>
+            </div>
+          </div>
+
+          <h1>轻量、清爽的<span class="accent">个人记账工具</span></h1>
+          <p class="hero-lead">
+            想记就记，记点生活小虾米。虾米记账（Shrimpy Book）专注于纯粹高效的日常收支管理，采用本地离线优先架构并支持多设备云端同步，帮助你轻松打理每一笔生活账目、周期计划与家庭共同流水。
+          </p>
+
+          <!-- 应用下载/获取说明（合规如实说明，无虚假链接） -->
+          <div class="status-box" role="status">
+            <div class="status-badge-row">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="status-title">应用获取与上架说明</span>
+              <span class="status-tag">开发测试阶段</span>
+            </div>
+            <p class="status-desc">
+              应用当前处于开发测试阶段，暂未上架应用市场（App Store 审核与备案准备中）。如需咨询产品进展或参与测试反馈，欢迎发邮件至
+              <a href="mailto:support@xiaminfo.cn">support@xiaminfo.cn</a>。
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-preview">
+          <div class="hero-phone-frame">
+            <img
+              src="assets/screen-records.png"
+              alt="虾米记账 App 首页收支记录界面截图"
+              width="266"
+              height="576"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心功能介绍 -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Core Features</span>
+          <h2>专注日常记账的核心能力</h2>
+          <p>去除繁杂干扰与理财广告，只保留真正高频、顺手的记账与统计体验。</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </div>
+            <h3>快速记一笔（收支记录）</h3>
+            <p>打开即记，内置加减运算数字键盘与高频分类面板，3 秒完成日常支出、收入及退款记录，支持备注与历史日期补记。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M18 20V10M12 20V4M6 20v-6" />
+              </svg>
+            </div>
+            <h3>分类统计与收支报表</h3>
+            <p>支持按日、月、年维度查看收支趋势、分类构成占比与消费排行，内置年度账单复盘视图，账目去向清晰直观。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+            </div>
+            <h3>周期记账与分期计划</h3>
+            <p>支持设置房租、水电、会员订阅等周期自动入账规则，以及大件消费分期计划管理，到期自动生成账单，合理把控收支节奏。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </div>
+            <h3>多账本与多人协作</h3>
+            <p>可按个人日常、家庭开支、旅行预算创建多个独立账本；支持通过二维码或邀请码邀请家人共同记账，实时共享同一份流水。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+              </svg>
+            </div>
+            <h3>离线优先与云端同步</h3>
+            <p>无网络环境下亦可完整读写本地账目；登录账号后自动将账本增量同步至云端，更换手机或多设备同时使用也不丢失数据。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+            </div>
+            <h3>多维搜索与表格导出</h3>
+            <p>支持按关键词、分类、账本与日期区间快速检索历史账目，并可随时导入 CSV 账单或导出为标准 CSV / Excel 文件自主备份。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 界面展示（真实 App 截图） -->
+    <section id="screenshots" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">App Screenshots</span>
+          <h2>真实应用界面展示</h2>
+          <p>温暖克制的纸感配色与原生交互设计，让每一次记账与查账都轻松自然。</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <figure class="shot-card">
+            <div class="phone-shell">
+              <img
+                src="assets/screen-records.png"
+                alt="虾米记账月度收支概览与每日流水列表界面"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              <h3 class="shot-title">收支流水与概览</h3>
+              <p class="shot-caption">按月汇总收入与支出，按日分组清晰呈现每一笔消费记录</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="phone-shell">
+              <img
+                src="assets/screen-composer.png"
+                alt="虾米记账快速记一笔键盘与分类选择界面"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              <h3 class="shot-title">快速记一笔</h3>
+              <p class="shot-caption">最近使用分类置顶，支持金额运算、日期切换与连续记账</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="phone-shell">
+              <img
+                src="assets/screen-plans.png"
+                alt="虾米记账周期记账与分期计划管理界面"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              <h3 class="shot-title">周期与分期计划</h3>
+              <p class="shot-caption">管理固定月租会员与分期消费，到期自动生成入账记录</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="phone-shell">
+              <img
+                src="assets/screen-profile.png"
+                alt="虾米记账个人中心、云同步状态与多人协作界面"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              <h3 class="shot-title">账号同步与账本中心</h3>
+              <p class="shot-caption">查看记账天数统计、云端同步状态、多人协作与分类管理</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于我们与主体公示 -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-text">
+            <span class="section-eyebrow">About Us</span>
+            <h2>关于虾米记账与运营主体</h2>
+            <p>
+              <strong>虾米记账（Shrimpy Book）</strong>由<strong>苏州姑苏遐米信息技术</strong>独立设计、开发与运营。我们致力于打造一款干净、可靠、尊重用户数据主权的日常记账工具。
+            </p>
+            <p>
+              我们严格遵守个人信息保护相关法律法规，不投放第三方商业广告，不向任何第三方出售用户记账数据。您可以随时查阅完整版
+              <a href="terms.html">《用户协议》</a>与<a href="privacy.html">《隐私政策》</a>了解我们的数据处理与安全保护机制。
+            </p>
+          </div>
+
+          <div class="info-table" aria-label="应用主体信息公示">
+            <div class="info-row">
+              <span class="info-label">应用名称</span>
+              <span class="info-value">虾米记账 / Shrimpy Book</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">开发 / 运营主体</span>
+              <span class="info-value">苏州姑苏遐米信息技术</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">当前状态</span>
+              <span class="info-value">开发测试阶段，暂未上架应用市场</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">官方联系邮箱</span>
+              <span class="info-value"><a href="mailto:support@xiaminfo.cn">support@xiaminfo.cn</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo-108.png" alt="虾米记账图标" width="34" height="34" />
+          <span class="footer-brand-name">虾米记账 / Shrimpy Book</span>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">官网首页</a>
+          <a href="terms.html">用户协议</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="mailto:support@xiaminfo.cn">联系我们</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 苏州姑苏遐米信息技术 版权所有</span>
+        <span>联系邮箱：<a href="mailto:support@xiaminfo.cn">support@xiaminfo.cn</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
