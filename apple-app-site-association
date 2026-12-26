@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "你的TeamID.com.xiami.shrimpybook",
+        "paths": ["*"]
+      }
+    ]
+  }
+}
