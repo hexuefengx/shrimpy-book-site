@@ -1,11 +1,2 @@
-{
-  "applinks": {
-    "apps": [],
-    "details": [
-      {
-        "appID": "你的TeamID.com.xiami.shrimpybook",
-        "paths": ["*"]
-      }
-    ]
-  }
-}
+ 
+{"applinks":{"apps":[],"details":[{"appID":"657VHGN8HW.hxfspace.shrimpy-book","paths":["/shrimpy-book-site/*"]}]}}
